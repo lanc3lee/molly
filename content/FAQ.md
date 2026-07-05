@@ -37,3 +37,5 @@ To help narrow this down and give you the best treatment steps, tell us:
 - Are you noticing any other physical signs like **bloating, white spots, or clamped fins**?
 
 Any questions? Join our telegram group http://t.me/singaporefish to ask our group experts.
+
+[Join our telegram channel for more molly stories, auctions, farm visits and news](https://t.me/balloonmolly)
