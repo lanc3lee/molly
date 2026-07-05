@@ -17,7 +17,8 @@ The comments explode. Half the room says "impossible," the other half swears the
 
 Turns out, both sides are a little right. This isn't a clean myth like "goldfish only have a 3-second memory." It's messier, weirder, and honestly more interesting than a flat yes-or-no.
 
-![[Guppy_molly_muppy01.jpeg]]
+
+![[Guppy_molly_muppy.jpg]]
 
 ## Wait, Muppies Are Actually a Thing?
 
