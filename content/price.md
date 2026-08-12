@@ -70,5 +70,5 @@ Buy less, wait it out, and let the oversupply do what oversupply always does to 
 
 Any questions? Join our telegram group http://t.me/singaporefish to ask our group experts.
 
-[Join our telegram channel for more molly stories, auctions, farm visits and news](https://t.me/balloonmolly)
+[Join our telegram channel for more molly stories, farm visits and news](https://t.me/balloonmolly)
 

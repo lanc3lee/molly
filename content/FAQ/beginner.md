@@ -101,4 +101,4 @@ You can, and many keepers do — they're the same species and will happily inter
 
 Any questions? Join our telegram group http://t.me/singaporefish to ask our group experts.
 
-[Join our telegram channel for more molly stories, auctions, farm visits and news](https://t.me/balloonmolly)
+[Join our telegram channel for more molly stories, farm visits and news](https://t.me/balloonmolly)

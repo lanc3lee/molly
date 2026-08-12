@@ -57,6 +57,6 @@ Every mistake is just a stepping stone. I am humbly taking this experience to sh
 
 Until the next auction—keep your eyes on the tank, watch your water parameters, and never stop learning!
 
-[Join our telegram channel for more molly stories, auctions, farm visits and news](https://t.me/balloonmolly)
+[Join our telegram channel for more molly stories, farm visits and news](https://t.me/balloonmolly)
 
 [Bid or list your mollies for auctions](https://t.me/balloonmollies)
